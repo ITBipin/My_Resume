@@ -1,0 +1,397 @@
+{
+  "id": "default-bipin-bihari-2026",
+  "versionLabel": "Built-in Resume (v1)",
+  "updatedAt": "2026-12-26T00:00:00.000Z",
+  "sourceFileName": "Bipin_Bihari_Resume.pdf",
+  "sourceFileType": "default",
+  "hasOriginalFile": false,
+  "name": "BIPIN BIHARI",
+  "headline": ".NET TECHNICAL LEAD | SENIOR FULL STACK .NET DEVELOPER",
+  "contact": {
+    "location": "Pune, India",
+    "phone": "+91 7028008798",
+    "email": "dev.bipin.career@gmail.com",
+    "linkedin": "linkedin.com/in/bipin-bihari-linkdin",
+    "github": "github.com/ITBipin",
+    "availability": "Open to Full-Time Permanent, C2H, Contract & Remote Opportunities | PAN India | Available from 01 Jan 2027"
+  },
+  "summary": "Technical Lead and Senior Full Stack .NET Developer with 9+ years of experience, including approximately 4 years in technical leadership and project lead responsibilities. Hands-on experience delivering enterprise applications across backend engineering (C#, .NET 8, ASP.NET Core Web API, microservices, SQL), frontend development (React, Next.js, Angular, Vue.js) and cloud platforms (Azure and AWS). Skilled in solution design, REST API development, responsive UI and API integration, secure application development, performance optimization, CI/CD, code reviews and mentoring. Uses AI-assisted development tools including Cursor and GitHub Copilot to support coding, debugging and development productivity.",
+  "coreCompetencies": [
+    "Full-Stack .NET Development",
+    "Technical Leadership & Team Mentoring",
+    "Microservices & Solution Design",
+    "REST/GraphQL API Development",
+    "Azure & AWS Cloud Delivery",
+    "SQL & NoSQL Data Platforms",
+    "Performance Optimization",
+    "CI/CD & DevOps",
+    "Secure Application Development"
+  ],
+  "technicalSkills": [
+    {
+      "category": "Backend & .NET",
+      "items": [
+        "C#",
+        ".NET 8",
+        ".NET Core",
+        "ASP.NET Core Web API",
+        "ASP.NET MVC",
+        "Web API",
+        "ASP.NET Web Forms",
+        "Entity Framework Core",
+        "Entity Framework",
+        "Dapper",
+        "LINQ",
+        "Dependency Injection",
+        "Middleware",
+        "Async/Await"
+      ]
+    },
+    {
+      "category": "Frontend & Mobile",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Angular",
+        "Vue.js",
+        "React Native",
+        "TypeScript",
+        "JavaScript",
+        "jQuery",
+        "HTML5",
+        "CSS3",
+        "responsive UI",
+        "component development",
+        "API integration",
+        "Tailwind CSS",
+        "Radix UI"
+      ]
+    },
+    {
+      "category": "Architecture & APIs",
+      "items": [
+        "Microservices",
+        "Clean Architecture",
+        "CQRS",
+        "Micro Frontends",
+        "SOA",
+        "Event-Driven Architecture",
+        "Design Patterns",
+        "OOP",
+        "SOLID",
+        "N-tier Architecture",
+        "RESTful APIs",
+        "GraphQL"
+      ]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": [
+        "Microsoft Azure (AKS, App Services, Functions, Blob Storage, Azure SQL, Service Bus, Key Vault, Active Directory)",
+        "AWS (EKS, MSK, SNS, SES, Lambda, S3)",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Azure DevOps",
+        "GitHub Actions",
+        "IIS"
+      ]
+    },
+    {
+      "category": "Data & Messaging",
+      "items": [
+        "SQL Server",
+        "T-SQL",
+        "Stored Procedures",
+        "Indexing",
+        "Query Optimization",
+        "PostgreSQL",
+        "MongoDB",
+        "Cosmos DB",
+        "Oracle SQL",
+        "Redis",
+        "Elasticsearch",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "category": "Security, Testing & Monitoring",
+      "items": [
+        "JWT",
+        "JWKS",
+        "OAuth 2.0",
+        "OWIN",
+        "Token-Based Authentication",
+        "xUnit",
+        "NUnit",
+        "Jest",
+        "Postman",
+        "SonarQube",
+        "Datadog",
+        "Serilog",
+        "NLog",
+        "Log4net",
+        "Health Checks"
+      ]
+    },
+    {
+      "category": "AI & Engineering Tools",
+      "items": [
+        "Cursor",
+        "GitHub Copilot (HVE)",
+        "ChatGPT",
+        "Antigravity",
+        "Prompt Engineering",
+        "Visual Studio",
+        "VS Code",
+        "SSMS",
+        "JIRA",
+        "Git",
+        "TFS"
+      ]
+    }
+  ],
+  "domainKnowledge": [
+    "Travel, Visa & Immigration Management",
+    "Recruitment & Talent Acquisition",
+    "Education & Academic Management",
+    "Library Management Systems",
+    "Enterprise Resource Planning (ERP)"
+  ],
+  "leadership": [
+    "Technical Leadership",
+    "Team Management",
+    "Task Breakdown",
+    "Solution Design",
+    "Code Reviews",
+    "Mentoring",
+    "Client Communication",
+    "Stakeholder Management",
+    "Agile/Scrum",
+    "SDLC",
+    "Production Support"
+  ],
+  "experience": [
+    {
+      "id": "exp-neosoft",
+      "role": "Technical Lead / Senior Full Stack .NET Developer",
+      "company": "NeoSOFT",
+      "location": "Pune",
+      "period": "Jan 2026 – Dec 2026",
+      "bullets": [
+        "Led a team of 4 developers, coordinating task breakdown, technical decisions, code reviews and delivery.",
+        "Developed backend APIs and frontend features using .NET 8, ASP.NET Core Web API, React, Next.js, Angular and SQL Server.",
+        "Worked across Azure and AWS deployment environments and CI/CD pipelines; collaborated on frontend, backend and cloud delivery.",
+        "Worked with clients and product stakeholders to clarify requirements, resolve blockers and mentor developers on clean code and debugging."
+      ]
+    },
+    {
+      "id": "exp-vgl",
+      "role": "Technical Lead / Senior Full Stack .NET Developer",
+      "company": "Vaibhav Global Ltd",
+      "location": "Jaipur",
+      "period": "Oct 2024 – Dec 2025",
+      "bullets": [
+        "Developed application features using .NET Core Web API, ASP.NET MVC, Entity Framework Core, Dapper and Angular.",
+        "Built and integrated REST APIs with internal and third-party systems; optimized SQL queries and indexes for e-commerce modules.",
+        "Handled production support and root-cause fixes; reviewed pull requests and mentored junior developers in an Agile Scrum team."
+      ]
+    },
+    {
+      "id": "exp-globallogic",
+      "role": "Full Stack .NET Developer",
+      "company": "GlobalLogic",
+      "location": "Greater Noida",
+      "period": "Aug 2021 – Sep 2024",
+      "bullets": [
+        "Served as Technical Lead (project role) on a Thesis Student Management application within a 12-member team.",
+        "Developed REST and GraphQL APIs using ASP.NET Core, ASP.NET MVC, C#, LINQ and SQL Server; built Angular and TypeScript UI features.",
+        "Worked with Azure Blob Storage, App Services and Functions; implemented JWT/OAuth authentication and xUnit/NUnit tests."
+      ]
+    },
+    {
+      "id": "exp-chetu",
+      "role": "Technical Lead / Senior .NET Developer",
+      "company": "Chetu India",
+      "location": "Noida",
+      "period": "Feb 2019 – Aug 2021",
+      "bullets": [
+        "Developed ASP.NET MVC and Web API modules using Entity Framework, Dapper and SQL Server; implemented business logic, reports, bug fixes and client releases using Git and TFS."
+      ]
+    },
+    {
+      "id": "exp-unitone",
+      "role": "Software Developer",
+      "company": "Unit One Solution",
+      "location": "Noida",
+      "period": "Feb 2017 – Feb 2019",
+      "bullets": [
+        "Built admin panels, dashboards, user management and reporting features using C#, ASP.NET Web Forms, ASP.NET MVC and SQL Server."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-jett",
+      "name": "JETT Visa Platform",
+      "role": "Technical Lead",
+      "description": "B2B web and mobile visa management platform covering country rules, vendors, pricing, taxes and the visa journey from inquiry to decision. Led a team of 4; designed .NET 8 microservices and APIs, developed React/Next.js features using a micro-frontend approach, used Cursor as an AI coding assistant, and supported Azure deployments, CI/CD and monitoring.",
+      "technologies": [
+        ".NET 8",
+        "C#",
+        "ASP.NET Core Web API",
+        "React",
+        "Next.js",
+        "React Native",
+        "TypeScript",
+        "Microservices",
+        "Micro Frontends",
+        "Clean Architecture",
+        "CQRS",
+        "MongoDB",
+        "PostgreSQL",
+        "Cosmos DB",
+        "Redis",
+        "Elasticsearch",
+        "Azure AKS",
+        "Azure Service Bus",
+        "Azure Blob Storage",
+        "Azure Functions",
+        "Azure App Services",
+        "Azure Key Vault",
+        "Docker",
+        "Kubernetes",
+        "GitHub Actions",
+        "Cursor",
+        "Datadog",
+        "Serilog",
+        "Health Checks"
+      ]
+    },
+    {
+      "id": "proj-idealhire",
+      "name": "Ideal Hire",
+      "role": "Senior Developer",
+      "description": "Job portal with user dashboard, admin panel and account management. Developed job listing, search and REST APIs with secure login and role-based access using independently deployable backend services.",
+      "technologies": [
+        "C#",
+        "ASP.NET Core Web API",
+        "ASP.NET MVC",
+        "Entity Framework Core",
+        "SQL Server",
+        "REST APIs",
+        "Microservices",
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "JWT",
+        "OAuth 2.0",
+        "Azure App Services",
+        "Azure SQL",
+        "Azure Key Vault",
+        "Docker",
+        "CI/CD",
+        "Git"
+      ]
+    },
+    {
+      "id": "proj-library",
+      "name": "Library Management System",
+      "role": "Full Stack Developer",
+      "description": "Book catalogue, member management, issue/return, fines and reporting. Developed Vue.js screens and REST APIs, with service-based modules for catalogue, membership and circulation workflows.",
+      "technologies": [
+        "C#",
+        ".NET Core Web API",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "SQL Server",
+        "LINQ",
+        "Microservices",
+        "Vue.js",
+        "JavaScript",
+        "JWT",
+        "Token-Based Authentication",
+        "AWS ECS",
+        "Amazon RDS",
+        "Amazon S3",
+        "Amazon SQS",
+        "Docker",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": "proj-collegeerp",
+      "name": "College ERP",
+      "role": "Software Developer",
+      "description": "Exam portal, timetable and student management system. Built exam portal and timetable modules with token-based login and modular backend services.",
+      "technologies": [
+        "C#",
+        "ASP.NET Core Web API",
+        "ASP.NET MVC",
+        "ASP.NET Web Forms",
+        "LINQ",
+        "SQL Server",
+        "Microservices",
+        "React",
+        "JavaScript",
+        "JWT",
+        "RabbitMQ",
+        "AWS EKS",
+        "Amazon S3",
+        "Amazon SNS",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Log4net",
+        "NLog"
+      ]
+    },
+    {
+      "id": "proj-thesis",
+      "name": "Thesis Student Management",
+      "role": "Technical Lead / Senior Developer",
+      "description": "Microservices-based academic application for student, supervisor and admin workflows. Developed secure backend APIs and Angular frontend features, improved data access through query tuning, pagination and caching, used GitHub Copilot as an AI coding assistant, and contributed to CI/CD and Azure cloud deployments.",
+      "technologies": [
+        "C#",
+        "ASP.NET Core Web API",
+        "ASP.NET MVC",
+        "LINQ",
+        "Dapper",
+        "SQL Server",
+        "PostgreSQL",
+        "Microservices",
+        "Angular",
+        "TypeScript",
+        "GraphQL",
+        "Azure Blob Storage",
+        "Azure App Services",
+        "Azure Functions",
+        "Azure SQL",
+        "Azure Service Bus",
+        "Key Vault",
+        "Active Directory",
+        "AWS S3",
+        "RabbitMQ",
+        "Event-Driven Architecture",
+        "JWT",
+        "JWKS",
+        "OAuth 2.0",
+        "OWIN",
+        "xUnit",
+        "NUnit",
+        "GitHub Copilot",
+        "Azure DevOps"
+      ]
+    }
+  ],
+  "certifications": [
+    "AZ-900 – Microsoft Azure Fundamentals",
+    "AZ-204 – Developing Solutions for Microsoft Azure",
+    "Agile and Scrum Fundamentals (Udemy)"
+  ],
+  "awards": [
+    "Shabash Card, NeoSOFT (2026)",
+    "Employee of the Month, Vaibhav Global Ltd (2025)",
+    "Spotlight Awards (2021, 2023) and Star of the Month, GlobalLogic"
+  ]
+}
